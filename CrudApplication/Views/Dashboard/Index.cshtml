@@ -1,0 +1,27 @@
+﻿@{
+    ViewBag.Title = "Dashboard";
+}
+
+<h3>Total Users: @ViewBag.TotalUsers</h3>
+
+<table class="table table-bordered">
+    <tr>
+        <th>Username</th>
+        <th>Email</th>
+        <th>Mobile</th>
+        <th>Country</th>
+    </tr>
+
+    @if (ViewBag.LastUsers != null)
+    {
+        foreach (var item in ViewBag.LastUsers)
+        {
+            <tr>
+                <td>@item.Username</td>
+                <td>@item.Email</td>
+                <td>@item.Mobile</td>
+                <td>@item.Country</td>
+            </tr>
+        }
+    }
+</table>
