@@ -62,7 +62,5 @@ sp_GetAllUsers – Retrieves all users
 sp_UpdateUser – Updates user information
 sp_DeleteUser – Deletes a user
 sp_GetTotalUsers – Returns total user count
-
 sp_GetLastFiveUsers – Retrieves last five registered users
-
 sp_GetUserById – Fetches user details by ID
